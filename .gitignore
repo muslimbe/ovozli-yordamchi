@@ -1,0 +1,16 @@
+# Kalitlar shu faylda turadi, hech qachon commit qilinmasin
+local.properties
+
+.gradle/
+build/
+*.apk
+.idea/
+*.iml
+
+# Server
+server/.env
+server/runtime/
+server/.venv/
+__pycache__/
+.pytest_cache/
+.kotlin/

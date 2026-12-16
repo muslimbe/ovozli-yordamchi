@@ -1,0 +1,19 @@
+# Bu fayldan nusxa olib, local.properties deb nomlang va qiymatlarni to'ldiring.
+# local.properties git'ga tushmaydi. Qiymatlar APK ichiga yoziladi: APK'ni birovga bermang.
+
+sdk.dir=C\:\\Users\\<siz>\\AppData\\Local\\Android\\Sdk
+
+# Majburiy: o'z serveringiz manzili va tokeni (server/.env dagi BRIDGE_TOKEN bilan bir xil).
+#   uy tarmog'i yoki Tailscale:  ws://<server-ip>:8787/phone
+#   ochiq internet:              wss://<domen>/phone   (faqat wss)
+BRIDGE_URL=
+BRIDGE_TOKEN=
+
+# Ixtiyoriy: o'zbekcha ovoz (Azure Speech). Bo'sh qolsa telefonning o'z TTS'i ishlatiladi.
+AZURE_SPEECH_KEY=
+AZURE_SPEECH_REGION=
+AZURE_TTS_VOICE=uz-UZ-MadinaNeural
+
+# Ixtiyoriy: YouTube Data API kaliti. Bo'lsa, birinchi topilgan video darhol qo'yiladi;
+# bo'lmasa YouTube qidiruv natijalari ochiladi va videoni qo'lda tanlash kerak bo'ladi.
+YOUTUBE_API_KEY=

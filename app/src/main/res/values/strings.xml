@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ovozli yordamchi</string>
+    <string name="btn_start">Gapirish</string>
+    <string name="btn_stop">To\'xtatish</string>
+    <string name="status_idle">Tayyor. Tugmani bosing.</string>
+    <string name="status_listening">Eshityapman…</string>
+    <string name="status_thinking">O\'ylayapman…</string>
+    <string name="status_speaking">Javob beryapman…</string>
+    <string name="no_bridge">BRIDGE_URL yoki BRIDGE_TOKEN kiritilmagan. local.properties faylini to\'ldirib, ilovani qayta yig\'ing.</string>
+    <string name="no_mic_permission">Mikrofonga ruxsat berilmagan. Sozlamalardan ruxsat bering.</string>
+    <string name="announce_messages">Kelgan xabarlarni o\'zi o\'qib bersin</string>
+    <string name="grant_notification_access">Xabarlarni o\'qish uchun bildirishnomalarga ruxsat bering</string>
+    <string name="log_you">Siz: %1$s</string>
+    <string name="log_assistant">Yordamchi: %1$s</string>
+    <string name="log_error">Xato: %1$s</string>
+</resources>
